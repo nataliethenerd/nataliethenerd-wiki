@@ -72,7 +72,7 @@ const config = {
       },
       footer: {
         links: [
-        
+
           {
             title: 'Community',
             items: [
@@ -87,6 +87,10 @@ const config = {
               {
                 label: 'Ko-Fi',
                 href: 'https://ko-fi.com/nataliethenerd',
+              },
+              {
+                label: 'Patreon',
+                href: 'https://patreon.com/nataliethenerd',
               },
             ],
           },

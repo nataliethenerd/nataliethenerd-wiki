@@ -33,9 +33,12 @@ This wiki contains resources made by me, Natalie the Nerd, *only*.
 
 The main resources are Game Boy based, including HD scans of Game Boy motherboard's solder mask and bare copper to aid troubleshooting without needing to read or understand schematics.
 
+#### All resources are open source - However it MUST NOT be included in paid only resources. All derivatives must be shared freely.
+
 **It will NEVER be a place to advertise products, just a bias free resource**
 
 :::
+
 
 
 #### Update log
@@ -43,4 +46,3 @@ The main resources are Game Boy based, including HD scans of Game Boy motherboar
 
 #### Do you have any suggestions or would like to donate a board to document?
 Message me by joining my [discord](https://discord.gg/vEKqsRTvCe)
-
